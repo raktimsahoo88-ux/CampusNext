@@ -1,0 +1,22 @@
+{
+  "name": "campusnext",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test *.test.js",
+    "db:migrate": "node migration-runner.js",
+    "notion:setup": "node notion-setup.js",
+    "notion:check": "node notion-setup.js --check"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "openid-client": "^6.9.1",
+    "pg": "^8.23.1",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1"
+  }
+}

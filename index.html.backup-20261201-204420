@@ -1,0 +1,48 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00D9FF">
+  <meta name="description" content="CampusNext Award-winning campus platform with AI event moderation, real-time notifications, and premium design.">
+  <meta name="author" content="CampusNext Team">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CampusNext CampusNext - Award Winning Design">
+  <meta property="og:description" content="Premium campus platform with beautiful design that wins prizes!">
+  <meta property="og:site_name" content="CampusNext">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="CampusNext CampusNext">
+  <meta name="twitter:description" content="Award-winning campus platform with stunning design!">
+  <title>CampusNext × CampusNext Team | Award Winning Design</title>
+  
+  <!-- NEW MODERN LOGO -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%237C3AED'/%3E%3Cstop offset='100%25' style='stop-color:%23EC4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='20' fill='url(%23g)'/%3E%3Cpath d='M30 65 L30 35 L50 35 L70 55 L70 35 L80 35 L80 65 L60 65 L40 45 L40 65 Z' fill='white' stroke='white' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%237C3AED'/%3E%3Cstop offset='100%25' style='stop-color:%23EC4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='20' fill='url(%23g)'/%3E%3Cpath d='M30 65 L30 35 L50 35 L70 55 L70 35 L80 35 L80 65 L60 65 L40 45 L40 65 Z' fill='white' stroke='white' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="refinements.css">
+  <link rel="stylesheet" href="onboarding.css">
+  <link rel="stylesheet" href="sync-status.css">
+  <link rel="stylesheet" href="login.css">
+  <link rel="stylesheet" href="chatbot.css">
+  <link rel="stylesheet" href="premium-design.css">
+  <link rel="stylesheet" href="tasks-redesign.css">
+
+  <script type="module" src="app.js"></script>
+  <script src="stars.js"></script>
+</head>
+<body>
+  <!-- AWARD-WINNING BRANDING -->
+  
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app"></div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>CampusNext × CampusNext Team needs JavaScript enabled.</noscript>
+</body>
+</html>
